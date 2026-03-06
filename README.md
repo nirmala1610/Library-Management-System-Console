@@ -105,7 +105,7 @@ LibraryManagementSystem
 1. Clone the repository
 
 ```
-git clone <repository-url>
+git clone https://github.com/nirmala1610/Library-Management-System-Console.git
 ```
 
 2. Open the project in any Java IDE (Eclipse / IntelliJ / VS Code)
