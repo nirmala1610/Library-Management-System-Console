@@ -1,0 +1,36 @@
+package com.kce.entity;
+
+import java.time.LocalDate;
+
+public class BorrowRecord {
+
+	private Book book;
+    private LocalDate  borrowDate;
+    private LocalDate  dueDate; 
+    public BorrowRecord(Book book, LocalDate  borrowDate) {
+        this.book = book;
+        this.borrowDate = borrowDate;
+        this.dueDate = borrowDate.plusDays(14);
+    }
+	public Book getBook() {
+		return book;
+	}
+	public void setBook(Book book) {
+		this.book = book;
+	}
+	public LocalDate getBorrowDate() {
+		return borrowDate;
+	}
+	public void setBorrowDate(LocalDate borrowDate) {
+		this.borrowDate = borrowDate;
+	}
+	public LocalDate getDueDate() {
+		return dueDate;
+	}
+	public void setDueDate(LocalDate dueDate) {
+		this.dueDate = dueDate;
+	}
+    
+    
+
+}
