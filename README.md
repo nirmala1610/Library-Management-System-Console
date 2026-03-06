@@ -126,30 +126,35 @@ git clone https://github.com/nirmala1610/Library-Management-System-Console.git
 
 ---
 
-## Sample Menu
+## Sample Screenshots
 
-```
-1. Add Book
-2. Register Member
-3. Borrow Book
-4. Return Book
-5. Search Book
-6. Member Report
-7. Book Report
-8. Top Borrowers
-9. Exit
-```
 
----
+<img width="980" height="463" alt="image" src="https://github.com/user-attachments/assets/91a1d18f-c682-4335-bcf9-d74fbe66a07e" />
 
-## Future Improvements
 
-* Add database support (MySQL)
-* Create GUI using JavaFX or Swing
-* Add user authentication
-* Convert system into a web application
+<img width="995" height="369" alt="image" src="https://github.com/user-attachments/assets/0233c351-ff9e-4d12-9af8-e9ccf0e8d6c5" />
 
----
+
+
+<img width="1011" height="358" alt="image" src="https://github.com/user-attachments/assets/1780deef-513d-43fb-8489-c07b2ec27086" />
+
+
+
+
+<img width="1082" height="342" alt="image" src="https://github.com/user-attachments/assets/86516328-3c40-4a12-a6a2-e38209444ea3" />
+
+<img width="1146" height="398" alt="image" src="https://github.com/user-attachments/assets/30ec4f64-c59f-4855-bc46-102949a715b9" />
+
+
+<img width="1072" height="393" alt="image" src="https://github.com/user-attachments/assets/66e5e330-4cfa-4b0b-96f6-cb63a6cc362e" />
+
+<img width="880" height="319" alt="image" src="https://github.com/user-attachments/assets/0b54bfed-f1e7-4784-bf88-d5ce9f5a6ea9" />
+
+<img width="965" height="355" alt="image" src="https://github.com/user-attachments/assets/558065db-f652-45ab-8ee4-a93e5ff248cd" />
+
+<img width="962" height="314" alt="image" src="https://github.com/user-attachments/assets/a4c4141e-91df-4cc5-9c3d-4fa3345cf8d4" />
+
+
 
 ## Author
 
